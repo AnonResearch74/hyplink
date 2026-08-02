@@ -58,3 +58,10 @@ Efficiency (Appendix): `benchmark_speed.py`.
 ## Notes
 - Trained NER weights and model checkpoints are withheld for anonymity and will be released on acceptance.
 - wandb logging is optional; pass --no_wandb.
+
+## Attribution
+The `hypencoder_cb/` package is adapted from the original Hypencoder
+implementation (Killingback et al., 2025), available at
+https://github.com/jfkback/hypencoder-paper, with modifications for
+text-conditioned mention-free biomedical entity linking. Please refer to and
+cite the original work; its license governs that portion of the code.
