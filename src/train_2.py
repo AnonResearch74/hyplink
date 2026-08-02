@@ -724,7 +724,7 @@ def main():
             best_metrics = copy.deepcopy(metrics)
             best_examples = copy.deepcopy(qual_examples)
             best_mention_acc = mention_acc
-            model.save_pretrained(str(MODEL_DIR))
+            model.save_pretrained(str(MODEL_DIR), safe_serialization=False)
             tokenizer.save_pretrained(str(MODEL_DIR))
             print(f"\n  *** NEW BEST  epoch={best_epoch}  {SELECTION_METRIC}={best_score:.4f} ***")
             print(f"  Saved → {MODEL_DIR}")

@@ -1,5 +1,5 @@
 torch>=2.0
-transformers>=4.37
+transformers==4.37.2
 datasets
 numpy
 scikit-learn
