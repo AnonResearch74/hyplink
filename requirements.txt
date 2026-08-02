@@ -1,0 +1,13 @@
+torch>=2.0
+transformers>=4.37
+datasets
+numpy
+scikit-learn
+tqdm
+pandas
+spacy
+scispacy
+bioc
+nltk
+fire
+# optional: wandb   (logging; all scripts run with --no_wandb)

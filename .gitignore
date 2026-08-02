@@ -1,0 +1,17 @@
+# data & outputs (never commit licensed data or artifacts)
+data/
+outputs/
+models/
+*.jsonl
+*.pt
+*.bin
+*.npy
+*.RRF
+# caches / logs
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+wandb/
+*.log
+*.egg-info/
+.DS_Store
